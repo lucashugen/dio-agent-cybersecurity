@@ -39,8 +39,16 @@ A melhoria implementada foi padronizar a saída da análise em um bloco fixo —
 
 ### Evidências dos testes
 
-![Agente pedindo contexto antes de analisar](docs/prints/contexto-ubuntu.png)
-![Análise final no formato padronizado](docs/prints/analise-appsec.png)
+![Agente realizando análise e resolvendo o app.py](docs/prints/analise_app_py_resposta_inicial1.png)
+![Agente realizando análise e resolvendo o app.py](docs/prints/analise_app_py_resposta_inicial2.png)
+![Agente realizando análise e resolvendo o app.py](docs/prints/analise_app_py_resposta_inicial3.png)
+![Agente realizando análise e resolvendo o app.py](docs/prints/analise_app_py_resposta_inicial4.png)
+![Agente realizando análise e resolvendo o app.py](docs/prints/analise_app_py_after.png)
+![Agente pedindo contexto antes de analisar](docs/prints/contexto1.png)
+![Análise final no formato padronizado](docs/prints/saida_padronizada1.png)
+![Análise final no formato padronizado](docs/prints/saida_padronizada2.png)
+![Análise final no formato padronizado](docs/prints/saida_padronizada3.png)
+![Análise final no formato padronizado](docs/prints/saida_padronizada4.png)
 
 ---
 
